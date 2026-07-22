@@ -4,45 +4,56 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>10 prompts indispensáveis para web designer</title>
-<meta name="description" content="Organizador dos 10 prompts indispensáveis para produção de Landing Pages. Briefing, estrutura, copy e finalização — copie cada prompt com um clique.">
+<meta name="description" content="Organizador dos 10 prompts indispensáveis para produção de Landing Pages. Briefing, estrutura, copy e finalização — copie cada prompt com um clique. Eneven Tech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ===================================================================
    RESET & TOKENS
 =================================================================== */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  /* Cores base */
-  --bg-light:#f3f1fb;
+  /* Cores base — Eneven Tech */
+  --bg-light:#FAFAFF;
   --bg-card:#ffffff;
-  --ink-900:#1b1233;
-  --ink-700:#2b2350;
-  --ink-500:#5b5570;
-  --ink-400:#8a84a0;
+  --ink-900:#1A1D23;
+  --ink-700:#2b2f38;
+  --ink-500:#5A5F6A;
+  --ink-400:#9AA1AE;
 
-  /* Marca (rosa/magenta + roxo) */
-  --pink-600:#d6216f;
-  --pink-500:#e5257d;
-  --pink-400:#f0479a;
-  --purple-700:#6b2d9c;
-  --purple-600:#8331b0;
+  /* Marca (roxo → azul) */
+  --brand:#6117C4;        /* roxo principal */
+  --brand-2:#21A8E4;      /* azul (fim do gradiente) */
+  --brand-deep:#4D12A0;   /* roxo escuro (hover) */
+  --brand-mid:#4a5fd6;    /* meio do gradiente (acentos) */
+  --purple-l:#8B5CF6;     /* roxo claro */
 
-  /* Gradientes */
-  --grad-brand:linear-gradient(135deg,#8331b0 0%,#d6216f 100%);
-  --grad-pink:linear-gradient(135deg,#e5257d 0%,#f0479a 100%);
-  --grad-hero:radial-gradient(120% 90% at 50% -10%,#3a1663 0%,#25113f 45%,#1a0b2e 100%);
+  /* Aliases mantidos para não quebrar componentes existentes */
+  --pink-600:var(--brand);
+  --pink-500:var(--brand-mid);
+  --pink-400:var(--brand-2);
+  --purple-700:var(--brand-deep);
+  --purple-600:var(--purple-l);
+
+  /* Gradientes (135° roxo→azul) */
+  --grad-brand:linear-gradient(135deg,#6117C4 0%,#21A8E4 100%);
+  --grad-pink:linear-gradient(135deg,#6117C4 0%,#21A8E4 100%);
+  --grad-hero:radial-gradient(1200px 520px at 85% -10%,rgba(112,72,232,.35),transparent 60%),radial-gradient(900px 420px at -10% 0%,rgba(33,168,228,.22),transparent 55%),linear-gradient(160deg,#1b1030 0%,#141726 55%,#101018 100%);
 
   /* Escuros (hero / cta) */
-  --dark-900:#160a29;
-  --dark-800:#1e1140;
-  --dark-panel:rgba(255,255,255,.04);
+  --dark-900:#101018;
+  --dark-800:#1A1D23;
+  --dark-panel:rgba(255,255,255,.05);
 
   --radius-lg:22px;
   --radius-md:16px;
   --radius-sm:12px;
-  --shadow-card:0 18px 45px -25px rgba(38,20,74,.55);
-  --shadow-soft:0 10px 30px -18px rgba(38,20,74,.4);
+  --shadow-card:0 2px 8px rgba(15,17,23,.05),0 18px 45px -26px rgba(97,23,196,.4);
+  --shadow-soft:0 2px 8px rgba(15,17,23,.05),0 8px 24px -16px rgba(97,23,196,.28);
 
-  --font-sans:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --font-sans:'Inter',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --font-display:'Sora','Inter',system-ui,sans-serif;
   --font-mono:'JetBrains Mono','SF Mono','Fira Code',ui-monospace,'Cascadia Code',Consolas,monospace;
 }
 
@@ -53,6 +64,9 @@ body{
   color:var(--ink-700);
   line-height:1.6;
   -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,.hero-badge,.mm-node .fase,.tab,.tl-step .n,.copy-btn,.cta-btn,.pc-label,.dica .d-label{
+  font-family:var(--font-display);letter-spacing:-.01em;
 }
 
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
@@ -80,11 +94,11 @@ body{
   margin:0 auto 26px;
   padding:9px 20px;border-radius:999px;
   background:rgba(255,255,255,.06);
-  border:1px solid rgba(240,71,154,.4);
+  border:1px solid rgba(124,109,246,.45);
   font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
-  color:#f3b8d6;
+  color:#c9c1f6;
 }
-.hero-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--pink-400);box-shadow:0 0 12px var(--pink-400)}
+.hero-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 12px var(--brand-2)}
 .hero-head{text-align:center}
 .hero h1{
   font-size:clamp(2.1rem,5.4vw,3.6rem);
@@ -119,7 +133,7 @@ body{
   content:"";position:absolute;left:20px;right:20px;top:0;height:3px;border-radius:3px;
   background:var(--grad-pink);
 }
-.mm-node .fase{font-size:10px;font-weight:700;letter-spacing:.18em;color:var(--pink-400);text-transform:uppercase}
+.mm-node .fase{font-size:10px;font-weight:700;letter-spacing:.18em;color:#9db8ff;text-transform:uppercase}
 .mm-node h3{color:#fff;font-size:1.05rem;font-weight:700;margin:4px 0 12px;display:flex;align-items:center;gap:8px}
 .mm-tags{display:flex;flex-wrap:wrap;gap:7px}
 .mm-tag{
@@ -131,14 +145,14 @@ body{
 .mm-center{display:flex;justify-content:center}
 .mm-core{
   width:190px;height:190px;border-radius:50%;
-  background:radial-gradient(circle at 50% 35%,#f0479a 0%,#d6216f 55%,#a01458 100%);
-  box-shadow:0 0 60px -8px rgba(214,33,111,.7);
+  background:radial-gradient(circle at 38% 30%,#21A8E4 0%,#6117C4 60%,#4D12A0 100%);
+  box-shadow:0 0 60px -6px rgba(97,23,196,.7);
   display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
   padding:22px;color:#fff;
 }
 .mm-core .core-ico{font-size:20px;margin-bottom:6px}
 .mm-core strong{font-size:1.25rem;font-weight:800;line-height:1.15}
-.mm-core span{font-size:11.5px;color:#ffe1ee;margin-top:8px;line-height:1.4}
+.mm-core span{font-size:11.5px;color:#e4e0ff;margin-top:8px;line-height:1.4}
 
 /* Timeline */
 .timeline{
@@ -177,7 +191,7 @@ body{
 .tab.active{
   color:#fff;border-color:transparent;
   background:var(--grad-brand);
-  box-shadow:0 12px 26px -12px rgba(214,33,111,.6);
+  box-shadow:0 12px 26px -12px rgba(97,23,196,.55);
 }
 .section-head{text-align:center;margin-bottom:36px}
 .section-head h2{
@@ -204,14 +218,14 @@ body{
   transition:background .25s;
 }
 .phase.open .phase-head{
-  background:linear-gradient(100deg,#fbeef5 0%,#f7edfb 100%);
+  background:linear-gradient(100deg,#f2edff 0%,#e9f4fd 100%);
 }
 .phase-num{
   flex:0 0 auto;width:46px;height:46px;border-radius:14px;
   display:flex;align-items:center;justify-content:center;
-  font-weight:800;font-size:1.05rem;color:var(--pink-600);
-  background:#fff;border:1px solid #f0d9e6;
-  box-shadow:0 6px 16px -10px rgba(214,33,111,.5);
+  font-weight:800;font-size:1.05rem;color:var(--brand);
+  background:#fff;border:1px solid #e4dcf6;
+  box-shadow:0 6px 16px -10px rgba(97,23,196,.45);
 }
 .phase.open .phase-num{color:var(--pink-600)}
 .phase-titles{flex:1 1 auto;min-width:0}
@@ -264,7 +278,7 @@ body{
   white-space:pre-wrap;word-break:break-word;
 }
 .pc-prompt .ph{
-  background:#fbdcea;color:var(--pink-600);
+  background:rgba(97,23,196,.10);color:var(--brand);
   font-weight:600;padding:1px 6px;border-radius:5px;white-space:nowrap;
 }
 
@@ -285,12 +299,12 @@ body{
 /* Dica da Mica */
 .dica{
   margin-top:18px;
-  background:linear-gradient(100deg,#fdeef5 0%,#f7eefb 100%);
-  border-left:4px solid var(--pink-500);
+  background:linear-gradient(100deg,#f2edff 0%,#e9f4fd 100%);
+  border-left:4px solid var(--brand);
   border-radius:0 var(--radius-sm) var(--radius-sm) 0;
   padding:16px 18px;
 }
-.dica .d-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pink-600);margin-bottom:6px}
+.dica .d-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:6px}
 .dica p{font-size:.92rem;color:var(--ink-500);line-height:1.6}
 
 /* Aviso ChatGPT/Claude */
@@ -313,7 +327,7 @@ body{
 }
 .cta::before{
   content:"";position:absolute;inset:0;
-  background:radial-gradient(60% 80% at 50% 120%,rgba(214,33,111,.35),transparent 70%);
+  background:radial-gradient(60% 80% at 50% 120%,rgba(33,168,228,.30),transparent 70%);
 }
 .cta-inner{position:relative;z-index:1;max-width:620px;margin:0 auto}
 .cta h2{font-size:clamp(1.5rem,3.6vw,2.05rem);font-weight:800;margin-bottom:14px}
@@ -323,10 +337,10 @@ body{
   font-family:inherit;font-size:15px;font-weight:700;color:#fff;
   background:var(--grad-pink);
   border:0;border-radius:999px;padding:16px 34px;cursor:pointer;text-decoration:none;
-  box-shadow:0 16px 34px -14px rgba(240,71,154,.8);
+  box-shadow:0 16px 34px -14px rgba(97,23,196,.75);
   transition:transform .18s,box-shadow .18s;
 }
-.cta-btn:hover{transform:translateY(-3px);box-shadow:0 22px 40px -14px rgba(240,71,154,.9)}
+.cta-btn:hover{transform:translateY(-3px);box-shadow:0 22px 40px -14px rgba(33,168,228,.7)}
 
 /* Rodapé simples */
 .foot{text-align:center;padding:0 0 40px;color:var(--ink-400);font-size:.85rem}
@@ -368,7 +382,7 @@ body{
 <header class="hero">
   <div class="wrap hero-inner">
     <div class="hero-head">
-      <span class="hero-badge">Mapa mental · Descomplicando sites</span>
+      <span class="hero-badge">Eneven Tech · Mapa mental de prompts</span>
       <h1>10 prompts indispensáveis<br>para <span class="accent">web designer</span></h1>
       <p class="hero-sub">Os prompts que eu uso no meu dia a dia atendendo cliente e criando site. Funcionam no ChatGPT e no Claude. Cola, ajusta dois detalhes e usa.</p>
     </div>
@@ -452,7 +466,7 @@ body{
     </section>
   </div>
 
-  <div class="foot">Organizador de prompts · Produção de Landing Pages</div>
+  <div class="foot">Eneven Tech · Organizador de prompts para Landing Pages</div>
 </main>
 
 <!-- Toast -->
