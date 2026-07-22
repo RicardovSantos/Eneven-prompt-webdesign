@@ -309,38 +309,11 @@ h1,h2,h3,h4,.hero-badge,.mm-node .fase,.tab,.tl-step .n,.copy-btn,.cta-btn,.pc-l
 
 /* Aviso ChatGPT/Claude */
 .notice{
-  margin-top:30px;
+  margin-top:30px;margin-bottom:50px;
   background:#fbf6ff;border:1px solid #ecdffb;border-radius:var(--radius-md);
   padding:18px 22px;font-size:.94rem;color:var(--ink-500);
 }
 .notice strong{color:var(--pink-600)}
-
-/* ===================================================================
-   CTA FINAL
-=================================================================== */
-.cta{
-  margin:50px 0 70px;
-  background:var(--grad-hero);
-  border-radius:26px;
-  padding:52px 30px;text-align:center;color:#fff;
-  position:relative;overflow:hidden;
-}
-.cta::before{
-  content:"";position:absolute;inset:0;
-  background:radial-gradient(60% 80% at 50% 120%,rgba(33,168,228,.30),transparent 70%);
-}
-.cta-inner{position:relative;z-index:1;max-width:620px;margin:0 auto}
-.cta h2{font-size:clamp(1.5rem,3.6vw,2.05rem);font-weight:800;margin-bottom:14px}
-.cta p{color:#cec6e4;font-size:1rem;margin-bottom:26px}
-.cta-btn{
-  display:inline-flex;align-items:center;gap:10px;
-  font-family:inherit;font-size:15px;font-weight:700;color:#fff;
-  background:var(--grad-pink);
-  border:0;border-radius:999px;padding:16px 34px;cursor:pointer;text-decoration:none;
-  box-shadow:0 16px 34px -14px rgba(97,23,196,.75);
-  transition:transform .18s,box-shadow .18s;
-}
-.cta-btn:hover{transform:translateY(-3px);box-shadow:0 22px 40px -14px rgba(33,168,228,.7)}
 
 /* Rodapé simples */
 .foot{text-align:center;padding:0 0 40px;color:var(--ink-400);font-size:.85rem}
@@ -455,15 +428,6 @@ h1,h2,h3,h4,.hero-badge,.mm-node .fase,.tab,.tl-step .n,.copy-btn,.cta-btn,.pc-l
     <div class="notice">
       <strong>Atenção:</strong> os 10 prompts funcionam tanto no ChatGPT quanto no Claude. A diferença é que o Claude costuma entregar texto mais natural em português do Brasil, e o ChatGPT é mais rápido pra brainstorm. Teste os dois e escolha o que combina mais com o seu fluxo.
     </div>
-
-    <!-- CTA -->
-    <section class="cta">
-      <div class="cta-inner">
-        <h2>Esse mapa também faz parte do Kit Web Designer</h2>
-        <p>O Kit reúne os materiais que eu uso no meu dia a dia atendendo cliente: planilhas, modelos, checklists e agora esse documento de prompts. Tudo pronto pra você baixar e começar a usar nos seus projetos hoje mesmo.</p>
-        <a href="#" class="cta-btn">Acessar o Kit Web Designer →</a>
-      </div>
-    </section>
   </div>
 
   <div class="foot">Eneven Tech · Organizador de prompts para Landing Pages</div>
