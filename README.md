@@ -1,6 +1,6 @@
 # Eneven — Organizador de Prompts para Landing Pages
 
-Página em **HTML/CSS/JS** (arquivo único) para organizar e copiar, com um clique, os **10 prompts indispensáveis** para produção de Landing Pages — do briefing à finalização. Interface com a identidade visual da **Eneven Tech** (roxo `#6117C4` → azul `#21A8E4`).
+Página em **HTML/CSS/JS** (separados em `index.html`, `styles.css` e `app.js`) para organizar, copiar com um clique e **ampliar** os **10 prompts indispensáveis** para produção de Landing Pages — do briefing à finalização. Interface com a identidade visual da **Eneven Tech** (roxo `#6117C4` → azul `#21A8E4`).
 
 ---
 
@@ -12,6 +12,7 @@ Página em **HTML/CSS/JS** (arquivo único) para organizar e copiar, com um cliq
   - texto em fonte monoespaçada com os **placeholders destacados** (ex.: `[NICHO DO CLIENTE]`);
   - botão **"Copiar prompt"** (copia para a área de transferência e confirma com um toast);
   - box **"Dica da Mica"** com orientação de uso.
+- **➕ Adicionar novo prompt** — botão ao final de cada fase que abre um formulário (título, resolve, prompt e dica). O novo prompt entra na fase com o selo **"Seu prompt"**, pode ser copiado como qualquer outro e removido pelo botão **"Remover"**. Fica salvo no navegador (`localStorage`).
 - **Aviso ChatGPT × Claude** — quando usar cada um.
 - **100% offline** — sem dependências ou build. As fontes carregam do Google Fonts (com fallback do sistema).
 
@@ -54,7 +55,7 @@ Nenhuma instalação necessária.
 
 ## 🛠️ Como editar os prompts
 
-Os prompts ficam num array de dados (`FASES`) dentro do próprio `index.html`, no bloco `<script>`. Para adicionar ou alterar um prompt, edite esse array — o restante da página é renderizado automaticamente.
+Os prompts-base ficam num array de dados (`FASES`) no arquivo **`app.js`**. Para adicionar ou alterar um prompt no código, edite esse array — o restante da página é renderizado automaticamente. (Para adicionar sem mexer no código, use o botão **"Adicionar novo prompt"** na própria página.)
 
 - Use `{{TEXTO}}` no prompt para marcar um **placeholder**; ele aparece destacado na tela e, ao copiar, vira `[TEXTO]`.
 
@@ -74,8 +75,11 @@ Os prompts ficam num array de dados (`FASES`) dentro do próprio `index.html`, n
 
 ```
 .
-├── index.html               # A página completa (HTML + CSS + JS)
-├── REFERENCIA DO PROJETO/    # Imagens de referência do design
+├── index.html                # Estrutura da página (marcação)
+├── styles.css                # Estilos / identidade visual Eneven Tech
+├── app.js                    # Dados (FASES) + renderização + interações + adicionar prompt
+├── REFERENCIA DO PROJETO/     # Imagens de referência do design
+├── prompts-designer.md        # Relatório de processo do repositório
 └── README.md
 ```
 
